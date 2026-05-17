@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The AC Service Tech Operator Track - Craig Migliaccio</title>
+<meta name="description" content="The application-gated cohort above the AC Service Tech book line. Two parallel quarterly tracks: Apprentice-to-Master Cohort and Shop Owner Cohort. Capped per cycle, operator-development scaffolding around the credential ladder.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="The AC Service Tech Operator Track - Craig Migliaccio">
+<meta property="og:description" content="For the working tech climbing the credential ladder or the shop owner scaffolding the business side. Capped, application-gated, quarterly cycles.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://andrei170.github.io/ac-service-tech-landing/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--bg-deep:#050506;--bg-elev:#0e0e10;--bg-card:rgba(20,20,24,0.7);--accent:#d4af37;--accent-bright:#ecc88a;--text-primary:#ece9e3;--text-secondary:#a09c93;--text-muted:#6c685f;--border:rgba(212,175,55,0.18);--border-strong:rgba(212,175,55,0.45);--accent-soft:rgba(212,175,55,0.08);--risk-red:#dc4040;--risk-soft:rgba(220,64,64,0.08)}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg-deep);color:var(--text-primary);line-height:1.65;overflow-x:hidden}
+  body::before{content:'';position:fixed;inset:0;background:radial-gradient(circle at 10% 0%,rgba(212,175,55,0.07),transparent 50%),radial-gradient(circle at 90% 100%,rgba(212,175,55,0.05),transparent 50%);pointer-events:none;z-index:0}
+  .container{max-width:1100px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  .container-narrow{max-width:780px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-0.01em;line-height:1.15}
+  nav{position:fixed;top:0;left:0;right:0;padding:16px 0;background:rgba(5,5,6,0.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);z-index:100}
+  .nav-inner{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;padding:0 28px}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;letter-spacing:0.04em}
+  .nav-cta{padding:10px 22px;background:var(--accent);color:var(--bg-deep);border-radius:2px;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none}
+  .nav-cta:hover{background:var(--accent-bright)}
+  .hero{padding:130px 0 50px;text-align:center}
+  .eyebrow{display:inline-block;padding:8px 18px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent-bright);margin-bottom:28px}
+  .hero h1{font-size:clamp(38px,5.5vw,64px);line-height:1.08;margin:0 auto 20px;max-width:880px;text-align:center;text-wrap:balance}
+  .hero h1 em{color:var(--accent);font-style:italic;font-weight:400}
+  .hero-sub{font-size:18px;color:var(--text-secondary);max-width:680px;margin:0 auto 32px;line-height:1.65;text-align:center;text-wrap:pretty}
+  .hero-meta{text-align:center;margin:0 auto 36px;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-muted)}
+  .hero-meta span{margin:0 14px}
+  .cta-primary{display:inline-block;padding:18px 44px;background:var(--accent);color:var(--bg-deep);border-radius:3px;font-size:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none;transition:all 0.3s ease;box-shadow:0 12px 30px rgba(212,175,55,0.25)}
+  .cta-primary:hover{background:var(--accent-bright);transform:translateY(-2px)}
+  .cta-wrap{text-align:center}
+  section{padding:80px 0}
+  .section-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;text-align:center}
+  .section-title{font-size:clamp(32px,4.5vw,52px);margin-bottom:18px;text-align:center;line-height:1.12}
+  .section-title em{color:var(--accent);font-style:italic;font-weight:400}
+  .section-intro{font-size:17px;color:var(--text-secondary);max-width:680px;margin:0 auto 56px;line-height:1.65;text-align:center}
+  .section-intro em{color:var(--accent);font-style:italic}
+  .who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1000px;margin:0 auto}
+  @media(max-width:760px){.who-grid{grid-template-columns:1fr}}
+  .who-card{padding:36px 28px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px}
+  .who-card .num{font-family:'Cormorant Garamond',serif;font-size:48px;color:var(--accent);font-weight:600;line-height:1;margin-bottom:12px}
+  .who-card h3{font-size:21px;margin-bottom:12px;color:var(--text-primary)}
+  .who-card p{color:var(--text-secondary);font-size:14px;line-height:1.7}
+  .pillar-list{max-width:880px;margin:0 auto}
+  .pillar{padding:36px 32px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;margin-bottom:18px}
+  .pillar .pillar-num{font-family:'Cormorant Garamond',serif;font-size:14px;color:var(--accent);text-transform:uppercase;letter-spacing:0.16em;margin-bottom:10px;font-weight:600}
+  .pillar h3{font-size:26px;margin-bottom:14px;color:var(--text-primary)}
+  .pillar .outcome{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--accent-bright);font-style:italic;line-height:1.4;margin-bottom:14px}
+  .pillar p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .work-note{margin:48px auto 0;padding:24px 28px;max-width:780px;text-align:center;font-style:italic;color:var(--text-secondary);font-size:15px;line-height:1.7;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+  .founder-block{display:flex;flex-direction:column;gap:36px;max-width:880px;margin:0 auto;align-items:center}
+  .founder-text{width:100%;text-align:left}
+  .founder-text .name-loc{font-size:13px;color:var(--accent);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:14px}
+  .founder-text h3{font-size:32px;margin-bottom:18px}
+  .founder-text .key-quote{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--text-primary);font-style:italic;line-height:1.4;margin-bottom:24px;padding:18px 22px;border-left:3px solid var(--accent);background:var(--accent-soft)}
+  .founder-text .key-quote em{color:var(--accent);font-style:italic}
+  .founder-text p{color:var(--text-secondary);font-size:15px;line-height:1.75;margin-bottom:14px}
+  .founder-text .key-statement{font-weight:600;color:var(--text-primary);font-size:16px;margin:18px 0;line-height:1.6}
+  .founder-text ul{list-style:none;padding:0;margin:18px 0 0 0}
+  .founder-text li{padding:6px 0;color:var(--text-secondary);font-size:14px;border-bottom:1px solid var(--border)}
+  .founder-text li:last-child{border-bottom:0}
+  .founder-text li::before{content:"\00B7";color:var(--accent);margin-right:10px;font-weight:bold}
+  .founder-text .trust-badge{display:inline-block;margin-top:20px;padding:8px 14px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:12px;color:var(--accent-bright);letter-spacing:0.08em}
+  .receipts-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1080px;margin:0 auto}
+  @media(max-width:760px){.receipts-wall{grid-template-columns:1fr}}
+  .receipt{padding:28px 24px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;font-style:italic;color:var(--text-secondary);font-size:14px;line-height:1.65}
+  .receipt .name{display:block;margin-top:14px;font-style:normal;color:var(--accent);font-size:13px;letter-spacing:0.06em;font-weight:600}
+  .receipts-note{text-align:center;margin-top:36px;font-size:13px;color:var(--text-muted);font-style:italic;max-width:680px;margin-left:auto;margin-right:auto;line-height:1.7}
+  .faq{max-width:780px;margin:0 auto}
+  .faq-item{padding:26px 0;border-bottom:1px solid var(--border)}
+  .faq-item h3{font-size:20px;margin-bottom:12px;color:var(--text-primary);text-align:left}
+  .faq-item p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .form-frame{max-width:680px;margin:0 auto;padding:40px;border:1px solid var(--border-strong);border-radius:6px;background:var(--bg-elev);box-shadow:0 30px 80px rgba(0,0,0,0.5)}
+  .form-frame h3{font-size:26px;margin-bottom:8px;text-align:center}
+  .form-frame p{color:var(--text-secondary);font-size:14px;text-align:center;margin-bottom:24px}
+  .final-cta-section{text-align:center;padding:100px 0}
+  .final-cta-section h2{font-size:clamp(32px,4vw,46px);margin-bottom:24px;max-width:780px;margin-left:auto;margin-right:auto}
+  .final-cta-section h2 em{color:var(--accent);font-style:italic;font-weight:400}
+  .final-cta-section p{font-size:17px;color:var(--text-secondary);max-width:580px;margin:0 auto 36px;line-height:1.65}
+  .final-cta-section .tagline{margin-top:48px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:var(--text-primary)}
+  .application-note{font-size:13px;color:var(--text-muted);margin-top:18px;letter-spacing:0.06em;font-style:italic}
+  .risk-callout{margin:40px auto 0;padding:22px 24px;max-width:780px;background:var(--risk-soft);border-left:3px solid var(--risk-red);border-radius:2px;line-height:1.7}
+  .risk-callout .risk-label{display:block;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#ff7a7a;margin-bottom:8px;font-weight:700}
+  .risk-callout p{color:#e2b5b5;font-size:14px;margin:0;line-height:1.7}
+  footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;color:var(--text-muted);font-size:13px}
+  footer .footer-meta{font-size:12px;letter-spacing:0.04em}
+  footer .footer-disclaimer{margin-top:14px;font-size:11px;color:var(--text-muted);font-style:italic;max-width:780px;margin:14px auto 0;line-height:1.6}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <div class="logo">AC Service Tech Operator Track</div>
+    <a href="#enrol" class="nav-cta">Apply</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <div class="eyebrow">The AC Service Tech Operator Track &middot; Hosted By Craig Migliaccio</div>
+    <h1>For the working tech climbing the credential ladder <em>and the shop owner scaffolding the business side.</em></h1>
+    <p class="hero-sub">Two parallel application-gated cohorts above the AC Service Tech book line. The Apprentice-to-Master Cohort (10 weeks). The Shop Owner Cohort (8 weeks). Capped per cycle. Quarterly cadence.</p>
+    <p class="hero-meta"><span>25 to 30 Per Cycle</span>&middot;<span>Quarterly Cycles</span>&middot;<span>Application Gated</span></p>
+
+    <div class="cta-wrap"><a href="#enrol" class="cta-primary">Apply To Enrol</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-eyebrow">Who This Is For</div>
+    <h2 class="section-title">If the book is the foundation, <em>the cohort is the operator scaffolding above it.</em></h2>
+    <div class="who-grid">
+      <div class="who-card">
+        <div class="num">01</div>
+        <h3>The 1-to-5-Year Tech</h3>
+        <p>You are on tools. You have between one and five years of field time. You want the scaffolding to climb the credential ladder faster - state license prep adjacency, technical content review cadence, operator-discipline scaffolding behind the climb. The Apprentice-to-Master Cohort is for you.</p>
+      </div>
+      <div class="who-card">
+        <div class="num">02</div>
+        <h3>The 1-to-5-Tech Shop Owner</h3>
+        <p>You are running a shop with one to five techs, or you are a senior tech ready to start one. You want the business-of-HVAC scaffolding underneath the technical work - pricing structure, dispatch rhythm, technician training cadence, recurring maintenance contract structure. The Shop Owner Cohort is for you.</p>
+      </div>
+      <div class="who-card">
+        <div class="num">03</div>
+        <h3>The Equivalent-Experience Operator</h3>
+        <p>You did not come up through the same path but you are placing real work with real licensing today. You want the room, the routine, and the operator-discipline scaffolding. The application asks the questions that calibrate the fit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(212,175,55,0.04),transparent)">
+  <div class="container">
+    <div class="section-eyebrow">The Apprentice-to-Master Cohort</div>
+    <h2 class="section-title">Five modules. <em>10 weeks.</em></h2>
+    <p class="section-intro">Plan audit, technical scaffolding, operator-discipline layer, license-prep adjacency, and the 90-day implementation runway after.</p>
+
+    <div class="pillar-list">
+      <div class="pillar">
+        <div class="pillar-num">Module One &middot; Plan Audit (Weeks 1-2)</div>
+        <h3>Walk the credential ladder against your current position.</h3>
+        <p class="outcome">By the end of week 2, the credential ladder is mapped, the gap to the next rung is named, and the journal cadence is set.</p>
+        <p>Where you sit on the credential ladder today (apprentice, junior installer, journeyman, master). The path between your current rung and the next. The official providers that own the credential (state board, apprentice program, EPA testing centre, manufacturer-certified path). What you can scaffold around the official providers without replacing them.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Two &middot; Technical Scaffolding (Weeks 3-4)</div>
+        <h3>The five topic areas asked most often on the master license exam.</h3>
+        <p class="outcome">By the end of week 4, the five topic areas are mapped to your current depth, the gaps are named, and the study plan is locked.</p>
+        <p>The technical content review cadence. The five topic clusters that come up most often (refrigerant cycle, electrical, controls, system diagnosis, code). The study plan that fits on top of a working week. The technical content is in the book line and the YouTube channel - this module scaffolds the discipline behind the climb.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Three &middot; Operator-Discipline Layer (Weeks 5-6)</div>
+        <h3>The discipline scaffolding behind the climb.</h3>
+        <p class="outcome">By the end of week 6, the operator-discipline routine is documented, journaled daily, and reviewed in the group call once a week.</p>
+        <p>Schedule discipline (study time vs. on-tools time vs. recovery time). Study discipline (the routine that holds across a 12-month climb). On-tools discipline (the journal cadence that catches the technical-gap surface before the exam does). This is not a tactic class. It is an operator-discipline class.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Four &middot; License-Prep Adjacency (Weeks 7-8)</div>
+        <h3>Walking the prep without replacing the official providers.</h3>
+        <p class="outcome">By the end of week 8, the prep adjacency is mapped against the official prep, the journal review cadence holds, and the next-step exam date is identified.</p>
+        <p>The official providers (state board, apprentice program, EPA testing centre, manufacturer-certified path) own the prep. This module scaffolds the operator who is preparing for the official exam. We do not write the exam. We do not grade the exam. We do not certify. The cohort scaffolds the discipline behind the prep cadence.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Five &middot; Implementation Runway (Weeks 9-10 + 90 Days After)</div>
+        <h3>The cadence that sits behind the cohort.</h3>
+        <p class="outcome">By the end of the 90 days, the journal is filled daily, the weekly review is in the group call rhythm, and the graduation criteria (plan adherence over a 60-day window) is met.</p>
+        <p>Weekly group call cadence. Office-hours blocks twice a month for one-on-one questions. Private cohort channel for the 90 days. The journal review is the spine - what got followed, what slipped, what to revise. The graduation criteria is plan adherence, measured over a 60-day window. The criteria is not "passed the exam by week N". The criteria is the discipline log.</p>
+      </div>
+    </div>
+    <p class="work-note">Live group call once a week with Craig. Two office-hours blocks per month for one-on-one questions. Private cohort channel for the duration. Journal templates, scaffolding worksheets, and the prep doc handed off as you complete each module.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-eyebrow">The Shop Owner Cohort</div>
+    <h2 class="section-title">Four modules. <em>8 weeks.</em></h2>
+    <p class="section-intro">Operator audit, pricing structure walk, dispatch rhythm and technician training cadence, and the 90-day implementation runway.</p>
+
+    <div class="pillar-list">
+      <div class="pillar">
+        <div class="pillar-num">Module One &middot; Operator Audit (Weeks 1-2)</div>
+        <h3>Where the shop sits today.</h3>
+        <p class="outcome">By the end of week 2, the operator audit is on the wall, the headcount band is named, the service-vs-install mix is locked, and the recurring-contract base is sized.</p>
+        <p>Tech headcount. Service vs. install mix. Average ticket. Recurring maintenance contract base. The geographic service radius. The dispatch tool, the CRM, the invoicing surface. This is the operator audit, not the financial audit. The numbers stay with the operator; the scaffolding stays with the cohort.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Two &middot; Pricing Structure Walk (Weeks 3-4)</div>
+        <h3>The pricing logic underneath every call.</h3>
+        <p class="outcome">By the end of week 4, the pricing structure is documented, the call-out / diagnostic / repair / install / maintenance contract logic is consistent, and the price-by-call-type matrix holds.</p>
+        <p>Call-out pricing. Diagnostic pricing. Repair pricing logic. Install pricing logic. Maintenance contract structure. The pricing logic that holds across techs, across calls, across seasons. The cohort does not set the prices. The cohort scaffolds the pricing structure the operator already uses.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Three &middot; Dispatch Rhythm + Tech Training Cadence (Weeks 5-6)</div>
+        <h3>The internal cadence that keeps the team up the ladder.</h3>
+        <p class="outcome">By the end of week 6, the dispatch rhythm is documented, the technician training cadence is on the calendar, and the internal review cadence is set weekly.</p>
+        <p>Dispatch rhythm (morning call review, day plan, route logic). Technician training cadence (the internal weekly that keeps a 1-to-5-tech shop up the ladder). Internal review cadence (the journal review that catches the technical-gap surface before the customer does). This is the team-discipline layer of the shop.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Four &middot; Implementation Runway (Weeks 7-8 + 90 Days After)</div>
+        <h3>The cadence that sits behind the cohort.</h3>
+        <p class="outcome">By the end of the 90 days, the operator journal is filled daily, the weekly team review is in rhythm, and the graduation criteria (plan adherence over a 60-day window) is met.</p>
+        <p>Weekly group call cadence. Office-hours blocks twice a month. Private cohort channel for the 90 days. The operator journal review is the spine. The graduation criteria is plan adherence, measured over a 60-day window. The criteria is not a specific revenue number. The criteria is the discipline log.</p>
+      </div>
+    </div>
+    <p class="work-note">Same group-call cadence, office-hours blocks, and private cohort channel as the Apprentice-to-Master Cohort. Cohorts run in parallel cycles; the live calls are split per track to keep the room calibrated to the operator profile.</p>
+  </div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(212,175,55,0.04),transparent)">
+  <div class="container">
+    <div class="section-eyebrow">About Craig</div>
+    <h2 class="section-title">The operator-educator behind AC Service Tech, <em>16-plus years on tools.</em></h2>
+    <div class="founder-block">
+      <div class="founder-text">
+        <div class="name-loc">Craig Migliaccio &middot; Founder, AC Service Tech LLC &middot; New Jersey HVACR Master License Holder + Licensed Teacher</div>
+        <h3>About Craig</h3>
+        <div class="key-quote">"16-plus years on tools. <em>The book is the foundation. The cohort is the operator scaffolding above it.</em>"</div>
+        <p>Craig Migliaccio is the founder of AC Service Tech LLC. New Jersey HVACR Master License Holder. Licensed Teacher of HVACR, Sheet Metal, and Building Maintenance in New Jersey. 16-plus years of field experience. The voice on the YouTube channel, on the podcast, and on the books is the same voice that runs the cohort.</p>
+        <p class="key-statement">The cohort is the operator step above the book line. The books teach the technical procedure. The podcast carries the technician question of the week. The cohort scaffolds the operator discipline behind the climb.</p>
+        <ul>
+          <li>500K-plus YouTube subscribers (@acservicetechchannel)</li>
+          <li>"AC Service Tech Answers" podcast on Apple Podcasts (active cadence)</li>
+          <li>Instagram following @acservicetech</li>
+          <li>Three published books on HVAC/R service procedures</li>
+          <li>Book one ("Refrigerant Charging and Service Procedures for Air Conditioning") reports 60K-plus copies sold</li>
+          <li>New Jersey HVACR Master License + Licensed Teacher credential</li>
+        </ul>
+        <span class="trust-badge">NJ HVACR Master License &middot; 16+ Years On Tools &middot; AC Service Tech LLC</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-eyebrow">A Note On Receipts</div>
+    <h2 class="section-title">The proof is in the discipline log, <em>not the page.</em></h2>
+    <p class="section-intro">Below are placeholder receipts for the inaugural cohort cycle. Real cohort testimonials swap in after the first cycle completes. The deeper proof is observable: the 500K-plus YouTube channel, the 60K-plus copies sold on book one, the active podcast cadence, and the 16-plus year on-tools track record.</p>
+    <div class="receipts-wall">
+      <div class="receipt">"The plan audit caught two gaps in my technical content review I had not seen in my own journal. Locked the revised study plan in week two and held it through the next 60 days."<span class="name">- Cohort placeholder, inaugural Apprentice-to-Master cycle</span></div>
+      <div class="receipt">"The pricing structure walk reset how I write a diagnostic ticket. The dispatch rhythm caught three lost-call patterns in week six."<span class="name">- Cohort placeholder, inaugural Shop Owner cycle</span></div>
+      <div class="receipt">"Past the book line and the free YouTube playlist. The 90-day runway is the part nobody publishes. Weekly review cadence plus journal review. The discipline finally compounded."<span class="name">- Cohort placeholder, inaugural cycle</span></div>
+    </div>
+    <p class="receipts-note">Placeholder receipts. Real cohort testimonials swap in after the inaugural cycle completes.</p>
+  </div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(212,175,55,0.04),transparent)">
+  <div class="container">
+    <div class="section-eyebrow">FAQ</div>
+    <h2 class="section-title">Common questions, <em>before applying.</em></h2>
+    <div class="faq">
+      <div class="faq-item"><h3>How is this different from the AC Service Tech books and the YouTube channel?</h3><p>The books and the YouTube channel cover the technical procedure end of the trade. The cohort is operator-development scaffolding. Plan audit, study discipline, journal cadence (Apprentice-to-Master), or pricing structure, dispatch rhythm, technician training cadence (Shop Owner). The technical content stays in the book line and the channel. The cohort scaffolds the operator behind it.</p></div>
+      <div class="faq-item"><h3>Does the cohort replace my state license prep, EPA 608, or manufacturer-certified training?</h3><p>No. The official providers stay official. The cohort scaffolds the operator discipline around the credential ladder, not in place of it. State license boards write the exam. EPA testing centres administer the EPA 608. Manufacturers run their own certification programs. The cohort scaffolds the operator who is preparing for those programs.</p></div>
+      <div class="faq-item"><h3>Is this an advisory or a managed-services engagement?</h3><p>No. The cohort is operator-development scaffolding. Plan audit, discipline cadence, journal review. It is not an advisory engagement, not a managed-services engagement, not consulting on a specific shop. The educational scope is operator discipline at the apprentice or shop-owner level.</p></div>
+      <div class="faq-item"><h3>How fast will I see results?</h3><p>The cohort measures plan adherence, not specific outcomes (license earned, revenue earned). The first measurable outcome is week one - the revised plan locked off the audit. The 60-day plan-adherence window is the graduation criteria. Anyone who promises a license outcome on a calendar is selling something the official providers do not authorise.</p></div>
+      <div class="faq-item"><h3>What is the time commitment?</h3><p>Apprentice-to-Master Cohort: 10 weeks plus a 90-day implementation runway. Shop Owner Cohort: 8 weeks plus a 90-day implementation runway. Weekly live call (60-75 min). Twice-monthly office hours optional. Journal review daily but lightweight (5-10 min per day).</p></div>
+      <div class="faq-item"><h3>What is the investment?</h3><p>Premium pricing in the application-based mid-tier range. Not a low-ticket course. The application surfaces the exact cycle pricing on submit. The cohort is priced for the working tech and the shop owner respectively.</p></div>
+      <div class="faq-item"><h3>What if I am too early?</h3><p>The application asks the questions that calibrate the fit. If the cohort is too early (less than one year on tools, or pre-shop-owner without active service work), the application routes you back to the AC Service Tech book line, the YouTube playlist sorted for first-year techs, and the podcast catalogue. Too early is a real answer.</p></div>
+      <div class="faq-item"><h3>What if I am past the cohort scope?</h3><p>The application routes the multi-shop owner or contractor-scale applicant to the advisory opt-in. The advisory work is capped at very small numbers per quarter and is a 1-to-1 engagement, not a cohort tier.</p></div>
+      <div class="faq-item"><h3>Refund policy?</h3><p>The refund policy locks with Craig per cycle. The application page surfaces the policy for the cycle you apply to.</p></div>
+      <div class="faq-item"><h3>Why do I have to apply?</h3><p>The cap is 25-30 operators per cycle, per track. The application sizes the room, checks the fit, and surfaces the pricing for the cycle you apply to. Four minutes to fill in. Manual review within 48 hours.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="enrol">
+  <div class="container-narrow">
+    <div class="section-eyebrow">Enrol</div>
+    <h2 class="section-title">Apply to the next cohort.</h2>
+    <p class="section-intro">Four-minute application. Cohort cycles run quarterly per track and cap at 25 to 30 to keep the room calibrated to the operator profile.</p>
+    <div class="form-frame">
+      <h3>AC Service Tech Operator Track &middot; Application</h3>
+      <p>Four minutes to fill in. Manual review within 48 hours. Application surfaces the exact cycle pricing and policy on submit.</p>
+      <p style="text-align:center;margin-top:24px;font-size:14px;color:var(--text-secondary)">Application Typeform embed sits here on the live build. Sample landing for review only.</p>
+    </div>
+    <p style="text-align:center;margin-top:24px;font-size:13px;color:var(--text-muted)">Or book a working session with Andrei (AG1) direct: <a href="https://calendly.com/ag-copy/call-with-andrei" style="color:var(--accent)">calendly.com/ag-copy/call-with-andrei</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="risk-callout">
+      <span class="risk-label">Operator-Development Frame</span>
+      <p>Operator-development cohort. Not ticketed trade training. EPA 608, state licensure, and manufacturer-certified programs stay with the existing official providers. Results vary by market, capital, and operator execution.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container-narrow">
+    <div class="final-cta-section">
+      <h2>If the book is the foundation, <em>the cohort is the operator scaffolding above it.</em></h2>
+      <p>Application takes four minutes. After you submit, manual review runs within 48 hours. No setter calls. No back-and-forth. Approved applicants get the enrolment link direct.</p>
+      <div class="cta-wrap"><a href="#enrol" class="cta-primary">Apply To Enrol</a></div>
+      <p class="application-note">Four-minute form &middot; Manual review within 48 hours</p>
+      <p class="tagline">Plan audit. Operator discipline. Journal cadence. 90-day runway.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p class="footer-meta">AC Service Tech Operator Track &middot; Craig Migliaccio &middot; 2026</p>
+    <p class="footer-disclaimer">Operator-development cohort. Not ticketed trade training. EPA 608, state licensure, and manufacturer-certified programs stay with the existing official providers. Results vary by market, capital, and operator execution. Sample landing page built by AG1 Consulting in AG1 brand colours. Brand colours and copy lock with Craig on day one of the install.</p>
+  </div>
+</footer>
+
+</body>
+</html>
